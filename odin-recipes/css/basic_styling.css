@@ -1,0 +1,43 @@
+
+* {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+body{
+    background: linear-gradient(36deg, cyan, yellow, magenta);
+    padding: 20px;
+    
+}
+
+h1{
+    backdrop-filter: blur(2em);
+    
+
+    padding: 1.6em;
+    margin-bottom: -0.7em;
+}
+
+#main_placard{
+    border-radius: 60px;
+    border-color: #ffffff;
+    margin: -1.75em auto;
+    width: 500px;
+    min-height: 200px; 
+
+    background-color: #ffffff;
+
+    padding: 2em 50px 50px 50px;
+
+
+}
+
+
+.menuname a {
+    text-decoration: none; /* Removes the underline */
+    color: #2c3e50; /* Clean dark grey text color */
+    display: flex;
+    flex-direction: column; /* Stacks text on top of the image */
+    align-items: center;
+    gap: 10px; /* Space between the cake text and the image */
+}
